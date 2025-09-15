@@ -1,0 +1,39 @@
+{
+  "base_url": "https://dubailand.gov.ae/en/rdc/judicial-judgement/judicial-judgments-form/#/",
+  "case_types": [
+    "Appeal",
+    "Conciliation",
+    "First Instance",
+    "Payment Writ"
+  ],
+  "years": [
+    2025
+  ],
+  "case_numbers": {
+    "test_set": [11],
+    "default_set": [11, 50, 100, 123, 200, 500],
+    "prime_numbers_file": "case_numbers_to_search.txt",
+    "range_start": 10,
+    "range_end": 200,
+    "range_step": 10,
+    "min_case_number": 10,
+    "exclude_single_digits": true
+  },
+  "max_searches_per_session": 100,
+  "captcha_method": "auto",
+  "captcha_settings": {
+    "method": "auto",
+    "fallback_to_manual": true,
+    "max_retries": 3,
+    "audio_challenge": true
+  },
+  "captcha_api_keys": {
+    "2captcha": "",
+    "anticaptcha": ""
+  },
+  "optimization_strategy": "adaptive",
+  "batch_size": 50,
+  "headless": false,
+  "output_dir": "scraped_data",
+  "log_level": "INFO"
+}
